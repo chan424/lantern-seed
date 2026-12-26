@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lantern Seed — Plant Growth Lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>Lantern Seed</h1>
+    <p>Plant Growth Laboratory</p>
+  </header>
+  <main>
+    <section class="controls">
+      <h2>Conditions</h2>
+      <label>Light <span id="light-val">70</span>%</label>
+      <input type="range" id="light" min="0" max="100" value="70">
+      <label>Water <span id="water-val">60</span>%</label>
+      <input type="range" id="water" min="0" max="100" value="60">
+      <label>Soil <span id="soil-val">80</span>%</label>
+      <input type="range" id="soil" min="0" max="100" value="80">
+      <label>Speed <span id="speed-val">1</span>x</label>
+      <input type="range" id="speed" min="1" max="5" value="1">
+      <div class="buttons">
+        <button id="start">Start</button>
+        <button id="pause">Pause</button>
+        <button id="reset">Reset</button>
+      </div>
+      <div class="buttons">
+        <button id="save">Save Run</button>
+        <button id="load">Load Last</button>
+      </div>
+    </section>
+    <section class="lab">
+      <canvas id="canvas" width="500" height="400"></canvas>
+      <div class="readouts">
+        <div>Day: <span id="day">0</span></div>
+        <div>Height: <span id="height">0.0</span> cm</div>
+        <div>Health: <span id="health">100</span>%</div>
+        <div>Rate: <span id="rate">0.0</span> cm/day</div>
+        <div>Stage: <span id="stage">Seed</span></div>
+      </div>
+    </section>
+    <section class="theory">
+      <h2>Notes</h2>
+      <p>Ideal growth needs balanced light, water, and rich soil. Too little or too much of any slows or stops growth. Health drops under stress. Compare your measured rate with the ideal shown after each day.</p>
+      <p id="ideal-note">Ideal daily rate under perfect conditions: about 1.2 cm/day for a young plant.</p>
+    </section>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
